@@ -70,18 +70,59 @@ def setores_de(texto):
     return [nome for nome, termos in cfg.SETORES.items() if contem(texto, termos)]
 
 
-def baixar(url):
+def _via_requests(url):
     resp = SESSAO.get(url, timeout=45)
     resp.raise_for_status()
     if not resp.encoding or resp.encoding.lower() == "iso-8859-1":
         resp.encoding = resp.apparent_encoding
-    return resp
+    return resp.text
+
+
+def _via_chrome(url):
+    """Mesma visita, mas com a 'assinatura' de conexão do navegador Chrome."""
+    from curl_cffi import requests as cr
+    resp = cr.get(url, impersonate="chrome", timeout=45,
+                  headers={"Accept-Language": "pt-BR,pt;q=0.9"})
+    resp.raise_for_status()
+    return resp.text
+
+
+def _via_leitor(url):
+    """Serviço de leitura público (r.jina.ai), que busca a página por outro caminho."""
+    resp = requests.get("https://r.jina.ai/" + url, timeout=90,
+                        headers={"X-Return-Format": "html", "User-Agent": SESSAO.headers["User-Agent"]})
+    resp.raise_for_status()
+    if len(resp.text) < 200:
+        raise ValueError("resposta vazia do leitor")
+    return resp.text
+
+
+CAMINHOS = [("acesso direto", _via_requests), ("como navegador", _via_chrome), ("leitor público", _via_leitor)]
+CAMINHO_POR_SITE = {}  # lembra o caminho que funcionou para cada site nesta execução
+
+
+def baixar(url):
+    """Tenta os caminhos em ordem; devolve (html, caminho usado)."""
+    site = url.split("/")[2]
+    ordem = CAMINHOS
+    if site in CAMINHO_POR_SITE:
+        ordem = [c for c in CAMINHOS if c[0] == CAMINHO_POR_SITE[site]] + [c for c in CAMINHOS if c[0] != CAMINHO_POR_SITE[site]]
+    erros = []
+    for nome, funcao in ordem:
+        try:
+            html = funcao(url)
+            CAMINHO_POR_SITE[site] = nome
+            return html, nome
+        except Exception as erro:  # noqa: BLE001
+            erros.append(f"{nome}: {type(erro).__name__}")
+    raise ConnectionError("todos os caminhos falharam (" + "; ".join(erros) + ")")
 
 
 # ------------------------------------------------------------ coletores
 def coletar_links(fonte):
     """Devolve {chave: {titulo, link}} com todos os links da página."""
-    html = baixar(fonte["url"]).text
+    html, via = baixar(fonte["url"])
+    fonte["_via"] = via
     sopa = BeautifulSoup(html, "html.parser")
     for lixo in sopa(["script", "style", "noscript"]):
         lixo.decompose()
@@ -102,7 +143,8 @@ def coletar_links(fonte):
 
 def coletar_texto(fonte):
     """Lei compilada: cada anotação de alteração é um item."""
-    html = baixar(fonte["url"]).text
+    html, via = baixar(fonte["url"])
+    fonte["_via"] = via
     texto = normalizar(BeautifulSoup(html, "html.parser").get_text(" "))
     itens = {}
     for m in ANOTACAO.finditer(texto):
@@ -116,6 +158,7 @@ def coletar_texto(fonte):
 
 
 def coletar_camara(fonte):
+    fonte["_via"] = "acesso direto"
     inicio = (agora() - timedelta(days=60)).strftime("%Y-%m-%d")
     itens = {}
     for palavra in cfg.PALAVRAS_CAMARA:
@@ -204,12 +247,13 @@ def main():
                 })
         todos = list(vistos | set(itens))
         estado[fonte["id"]] = {"vistos": todos[-MAX_VISTOS_POR_FONTE:]}
+        aviso_via = "" if fonte.get("_via") == "acesso direto" else f"Lida pelo caminho: {fonte.get('_via')}. "
         registro.update(
-            status="ok", verificado_em=momento, novos=novos, itens=len(itens),
-            mensagem="Primeira verificação: itens registrados, avisos a partir da próxima." if anterior is None else "",
+            status="ok", verificado_em=momento, novos=novos, itens=len(itens), via=fonte.get("_via"),
+            mensagem=aviso_via + ("Primeira verificação: itens registrados, avisos a partir da próxima." if anterior is None else ""),
         )
         status_fontes.append(registro)
-        print(f"[OK] {fonte['id']}: {len(itens)} itens, {novos} novos")
+        print(f"[OK] {fonte['id']} ({fonte.get('_via')}): {len(itens)} itens, {novos} novos")
 
     avisos.sort(key=lambda a: a["data"], reverse=True)
     dados = {"atualizado_em": momento, "fontes": status_fontes,
