@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-01T03:22:12-03:00",
+ "atualizado_em": "2026-12-01T06:44:26-03:00",
  "fontes": [
   {
    "id": "rfb-programa",
@@ -8,11 +8,11 @@
    "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo",
    "tipo": "indice",
    "status": "ok",
-   "verificado_em": "2026-12-01T03:22:12-03:00",
+   "verificado_em": "2026-12-01T06:44:26-03:00",
    "novos": 0,
    "itens": 389,
-   "via": "leitor público",
-   "mensagem": "Lida pelo caminho: leitor público. "
+   "via": "acesso direto",
+   "mensagem": ""
   },
   {
    "id": "rfb-legislacao",
@@ -21,11 +21,11 @@
    "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/legislacao",
    "tipo": "indice",
    "status": "ok",
-   "verificado_em": "2026-12-01T03:22:12-03:00",
+   "verificado_em": "2026-12-01T06:44:26-03:00",
    "novos": 0,
    "itens": 373,
-   "via": "leitor público",
-   "mensagem": "Lida pelo caminho: leitor público. "
+   "via": "acesso direto",
+   "mensagem": ""
   },
   {
    "id": "rfb-orientacoes-2026",
@@ -34,11 +34,11 @@
    "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/programas-e-atividades/reforma-consumo/orientacoes-2026",
    "tipo": "indice",
    "status": "ok",
-   "verificado_em": "2026-12-01T03:22:12-03:00",
+   "verificado_em": "2026-12-01T06:44:26-03:00",
    "novos": 0,
    "itens": 99,
-   "via": "leitor público",
-   "mensagem": "Lida pelo caminho: leitor público. "
+   "via": "como navegador",
+   "mensagem": "Lida pelo caminho: como navegador. "
   },
   {
    "id": "rfb-dfe",
@@ -47,11 +47,11 @@
    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/empresas-e-negocios/dfe",
    "tipo": "indice",
    "status": "ok",
-   "verificado_em": "2026-12-01T03:22:12-03:00",
+   "verificado_em": "2026-12-01T06:44:26-03:00",
    "novos": 0,
    "itens": 18,
-   "via": "leitor público",
-   "mensagem": "Lida pelo caminho: leitor público. "
+   "via": "como navegador",
+   "mensagem": "Lida pelo caminho: como navegador. "
   },
   {
    "id": "rfb-manuais",
@@ -60,11 +60,11 @@
    "url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/manuais/reforma-tributaria-do-consumo",
    "tipo": "indice",
    "status": "ok",
-   "verificado_em": "2026-12-01T03:22:12-03:00",
+   "verificado_em": "2026-12-01T06:44:26-03:00",
    "novos": 0,
    "itens": 379,
-   "via": "leitor público",
-   "mensagem": "Lida pelo caminho: leitor público. "
+   "via": "como navegador",
+   "mensagem": "Lida pelo caminho: como navegador. "
   },
   {
    "id": "rfb-noticias",
@@ -73,11 +73,11 @@
    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "tipo": "noticias",
    "status": "ok",
-   "verificado_em": "2026-12-01T03:22:12-03:00",
+   "verificado_em": "2026-12-01T06:44:26-03:00",
    "novos": 0,
    "itens": 403,
-   "via": "leitor público",
-   "mensagem": "Lida pelo caminho: leitor público. "
+   "via": "como navegador",
+   "mensagem": "Lida pelo caminho: como navegador. "
   },
   {
    "id": "mf-regulamentacao",
@@ -86,11 +86,11 @@
    "url": "https://www.gov.br/fazenda/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria/regulamentacao-da-reforma-tributaria",
    "tipo": "indice",
    "status": "ok",
-   "verificado_em": "2026-12-01T03:22:12-03:00",
+   "verificado_em": "2026-12-01T06:44:26-03:00",
    "novos": 0,
    "itens": 240,
-   "via": "leitor público",
-   "mensagem": "Lida pelo caminho: leitor público. "
+   "via": "como navegador",
+   "mensagem": "Lida pelo caminho: como navegador. "
   },
   {
    "id": "mf-noticias",
@@ -99,11 +99,11 @@
    "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "tipo": "noticias",
    "status": "ok",
-   "verificado_em": "2026-12-01T03:22:12-03:00",
+   "verificado_em": "2026-12-01T06:44:26-03:00",
    "novos": 0,
    "itens": 342,
-   "via": "leitor público",
-   "mensagem": "Lida pelo caminho: leitor público. "
+   "via": "como navegador",
+   "mensagem": "Lida pelo caminho: como navegador. "
   },
   {
    "id": "cgibs-legislacoes",
@@ -112,7 +112,7 @@
    "url": "https://www.cgibs.gov.br/legislacoes",
    "tipo": "indice",
    "status": "ok",
-   "verificado_em": "2026-12-01T03:22:12-03:00",
+   "verificado_em": "2026-12-01T06:44:26-03:00",
    "novos": 0,
    "itens": 35,
    "via": "acesso direto",
@@ -125,7 +125,7 @@
    "url": "https://www.cgibs.gov.br/central-de-conteudo",
    "tipo": "indice",
    "status": "ok",
-   "verificado_em": "2026-12-01T03:22:12-03:00",
+   "verificado_em": "2026-12-01T06:44:26-03:00",
    "novos": 0,
    "itens": 35,
    "via": "acesso direto",
@@ -138,7 +138,7 @@
    "url": "https://www.cgibs.gov.br/mapa-do-site",
    "tipo": "indice",
    "status": "ok",
-   "verificado_em": "2026-12-01T03:22:12-03:00",
+   "verificado_em": "2026-12-01T06:44:26-03:00",
    "novos": 0,
    "itens": 52,
    "via": "acesso direto",
@@ -151,7 +151,7 @@
    "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
    "tipo": "texto",
    "status": "ok",
-   "verificado_em": "2026-12-01T03:22:12-03:00",
+   "verificado_em": "2026-12-01T06:44:26-03:00",
    "novos": 0,
    "itens": 10,
    "via": "acesso direto",
@@ -164,7 +164,7 @@
    "url": "https://www.planalto.gov.br/ccivil_03/Constituicao/Emendas/Emc/emc132.htm",
    "tipo": "texto",
    "status": "ok",
-   "verificado_em": "2026-12-01T03:22:12-03:00",
+   "verificado_em": "2026-12-01T06:44:26-03:00",
    "novos": 0,
    "itens": 1,
    "via": "acesso direto",
@@ -177,7 +177,7 @@
    "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes",
    "tipo": "camara",
    "status": "ok",
-   "verificado_em": "2026-12-01T03:22:12-03:00",
+   "verificado_em": "2026-12-01T06:44:26-03:00",
    "novos": 0,
    "itens": 14,
    "via": "acesso direto",
@@ -190,7 +190,7 @@
    "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=",
    "tipo": "indice",
    "status": "ok",
-   "verificado_em": "2026-12-01T03:22:12-03:00",
+   "verificado_em": "2026-12-01T06:44:26-03:00",
    "novos": 0,
    "itens": 382,
    "via": "acesso direto",
@@ -203,7 +203,7 @@
    "url": "https://www.cte.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=Y0nErnoZpsg=",
    "tipo": "indice",
    "status": "ok",
-   "verificado_em": "2026-12-01T03:22:12-03:00",
+   "verificado_em": "2026-12-01T06:44:26-03:00",
    "novos": 0,
    "itens": 153,
    "via": "acesso direto",
@@ -216,7 +216,7 @@
    "url": "https://dfe-portal.svrs.rs.gov.br/Nfce/Documentos",
    "tipo": "indice",
    "status": "ok",
-   "verificado_em": "2026-12-01T03:22:12-03:00",
+   "verificado_em": "2026-12-01T06:44:26-03:00",
    "novos": 0,
    "itens": 36,
    "via": "acesso direto",
@@ -229,11 +229,11 @@
    "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica",
    "tipo": "indice",
    "status": "ok",
-   "verificado_em": "2026-12-01T03:22:12-03:00",
+   "verificado_em": "2026-12-01T06:44:26-03:00",
    "novos": 0,
    "itens": 145,
-   "via": "leitor público",
-   "mensagem": "Lida pelo caminho: leitor público. "
+   "via": "como navegador",
+   "mensagem": "Lida pelo caminho: como navegador. "
   },
   {
    "id": "nfse-rtc",
@@ -242,11 +242,11 @@
    "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc",
    "tipo": "indice",
    "status": "ok",
-   "verificado_em": "2026-12-01T03:22:12-03:00",
+   "verificado_em": "2026-12-01T06:44:26-03:00",
    "novos": 0,
    "itens": 167,
-   "via": "leitor público",
-   "mensagem": "Lida pelo caminho: leitor público. "
+   "via": "como navegador",
+   "mensagem": "Lida pelo caminho: como navegador. "
   },
   {
    "id": "simples-nacional",
@@ -255,7 +255,7 @@
    "url": "https://www8.receita.fazenda.gov.br/SimplesNacional/",
    "tipo": "noticias",
    "status": "ok",
-   "verificado_em": "2026-12-01T03:22:12-03:00",
+   "verificado_em": "2026-12-01T06:44:26-03:00",
    "novos": 0,
    "itens": 27,
    "via": "acesso direto",
