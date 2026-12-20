@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-20T02:38:34-03:00",
+ "atualizado_em": "2026-12-20T03:53:53-03:00",
  "fontes": [
   {
    "id": "rfb-programa",
@@ -7,12 +7,9 @@
    "orgao": "Receita Federal",
    "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo",
    "tipo": "indice",
-   "status": "ok",
-   "verificado_em": "2026-12-20T02:38:34-03:00",
-   "novos": 0,
-   "itens": 403,
-   "via": "acesso direto",
-   "mensagem": ""
+   "status": "erro",
+   "mensagem": "ConnectionError: todos os caminhos falharam (acesso direto: ConnectionError; como navegador: Timeout; leitor público: HTTPError)",
+   "verificado_em": "2026-12-20T03:53:53-03:00"
   },
   {
    "id": "rfb-legislacao",
@@ -20,12 +17,9 @@
    "orgao": "Receita Federal",
    "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/legislacao",
    "tipo": "indice",
-   "status": "ok",
-   "verificado_em": "2026-12-20T02:38:34-03:00",
-   "novos": 0,
-   "itens": 386,
-   "via": "acesso direto",
-   "mensagem": ""
+   "status": "erro",
+   "mensagem": "ConnectionError: todos os caminhos falharam (acesso direto: ConnectionError; como navegador: Timeout; leitor público: HTTPError)",
+   "verificado_em": "2026-12-20T03:53:53-03:00"
   },
   {
    "id": "rfb-orientacoes-2026",
@@ -33,12 +27,9 @@
    "orgao": "Receita Federal",
    "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/programas-e-atividades/reforma-consumo/orientacoes-2026",
    "tipo": "indice",
-   "status": "ok",
-   "verificado_em": "2026-12-20T02:38:34-03:00",
-   "novos": 0,
-   "itens": 99,
-   "via": "como navegador",
-   "mensagem": "Lida pelo caminho: como navegador. "
+   "status": "erro",
+   "mensagem": "ConnectionError: todos os caminhos falharam (acesso direto: ConnectionError; como navegador: Timeout; leitor público: HTTPError)",
+   "verificado_em": "2026-12-20T03:53:53-03:00"
   },
   {
    "id": "rfb-dfe",
@@ -46,12 +37,9 @@
    "orgao": "Receita Federal",
    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/empresas-e-negocios/dfe",
    "tipo": "indice",
-   "status": "ok",
-   "verificado_em": "2026-12-20T02:38:34-03:00",
-   "novos": 0,
-   "itens": 18,
-   "via": "como navegador",
-   "mensagem": "Lida pelo caminho: como navegador. "
+   "status": "erro",
+   "mensagem": "ConnectionError: todos os caminhos falharam (acesso direto: ConnectionError; como navegador: Timeout; leitor público: HTTPError)",
+   "verificado_em": "2026-12-20T03:53:53-03:00"
   },
   {
    "id": "rfb-manuais",
@@ -59,12 +47,9 @@
    "orgao": "Receita Federal",
    "url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/manuais/reforma-tributaria-do-consumo",
    "tipo": "indice",
-   "status": "ok",
-   "verificado_em": "2026-12-20T02:38:34-03:00",
-   "novos": 0,
-   "itens": 392,
-   "via": "como navegador",
-   "mensagem": "Lida pelo caminho: como navegador. "
+   "status": "erro",
+   "mensagem": "ConnectionError: todos os caminhos falharam (acesso direto: ConnectionError; como navegador: Timeout; leitor público: HTTPError)",
+   "verificado_em": "2026-12-20T03:53:53-03:00"
   },
   {
    "id": "rfb-noticias",
@@ -72,12 +57,9 @@
    "orgao": "Receita Federal",
    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "tipo": "noticias",
-   "status": "ok",
-   "verificado_em": "2026-12-20T02:38:34-03:00",
-   "novos": 0,
-   "itens": 415,
-   "via": "como navegador",
-   "mensagem": "Lida pelo caminho: como navegador. "
+   "status": "erro",
+   "mensagem": "ConnectionError: todos os caminhos falharam (acesso direto: ConnectionError; como navegador: Timeout; leitor público: HTTPError)",
+   "verificado_em": "2026-12-20T03:53:53-03:00"
   },
   {
    "id": "mf-regulamentacao",
@@ -85,12 +67,9 @@
    "orgao": "Ministério da Fazenda",
    "url": "https://www.gov.br/fazenda/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria/regulamentacao-da-reforma-tributaria",
    "tipo": "indice",
-   "status": "ok",
-   "verificado_em": "2026-12-20T02:38:34-03:00",
-   "novos": 0,
-   "itens": 241,
-   "via": "como navegador",
-   "mensagem": "Lida pelo caminho: como navegador. "
+   "status": "erro",
+   "mensagem": "ConnectionError: todos os caminhos falharam (acesso direto: ConnectionError; como navegador: Timeout; leitor público: HTTPError)",
+   "verificado_em": "2026-12-20T03:53:53-03:00"
   },
   {
    "id": "mf-noticias",
@@ -98,12 +77,9 @@
    "orgao": "Ministério da Fazenda",
    "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "tipo": "noticias",
-   "status": "ok",
-   "verificado_em": "2026-12-20T02:38:34-03:00",
-   "novos": 0,
-   "itens": 354,
-   "via": "como navegador",
-   "mensagem": "Lida pelo caminho: como navegador. "
+   "status": "erro",
+   "mensagem": "ConnectionError: todos os caminhos falharam (acesso direto: ConnectionError; como navegador: Timeout; leitor público: HTTPError)",
+   "verificado_em": "2026-12-20T03:53:53-03:00"
   },
   {
    "id": "cgibs-legislacoes",
@@ -112,7 +88,7 @@
    "url": "https://www.cgibs.gov.br/legislacoes",
    "tipo": "indice",
    "status": "ok",
-   "verificado_em": "2026-12-20T02:38:34-03:00",
+   "verificado_em": "2026-12-20T03:53:53-03:00",
    "novos": 0,
    "itens": 39,
    "via": "acesso direto",
@@ -125,7 +101,7 @@
    "url": "https://www.cgibs.gov.br/central-de-conteudo",
    "tipo": "indice",
    "status": "ok",
-   "verificado_em": "2026-12-20T02:38:34-03:00",
+   "verificado_em": "2026-12-20T03:53:53-03:00",
    "novos": 0,
    "itens": 39,
    "via": "acesso direto",
@@ -138,7 +114,7 @@
    "url": "https://www.cgibs.gov.br/mapa-do-site",
    "tipo": "indice",
    "status": "ok",
-   "verificado_em": "2026-12-20T02:38:34-03:00",
+   "verificado_em": "2026-12-20T03:53:53-03:00",
    "novos": 0,
    "itens": 56,
    "via": "acesso direto",
@@ -151,7 +127,7 @@
    "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
    "tipo": "texto",
    "status": "ok",
-   "verificado_em": "2026-12-20T02:38:34-03:00",
+   "verificado_em": "2026-12-20T03:53:53-03:00",
    "novos": 0,
    "itens": 11,
    "via": "acesso direto",
@@ -164,7 +140,7 @@
    "url": "https://www.planalto.gov.br/ccivil_03/Constituicao/Emendas/Emc/emc132.htm",
    "tipo": "texto",
    "status": "ok",
-   "verificado_em": "2026-12-20T02:38:34-03:00",
+   "verificado_em": "2026-12-20T03:53:53-03:00",
    "novos": 0,
    "itens": 1,
    "via": "acesso direto",
@@ -177,7 +153,7 @@
    "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes",
    "tipo": "camara",
    "status": "ok",
-   "verificado_em": "2026-12-20T02:38:34-03:00",
+   "verificado_em": "2026-12-20T03:53:53-03:00",
    "novos": 0,
    "itens": 25,
    "via": "acesso direto",
@@ -189,12 +165,9 @@
    "orgao": "Portal NF-e",
    "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=",
    "tipo": "indice",
-   "status": "ok",
-   "verificado_em": "2026-12-20T02:38:34-03:00",
-   "novos": 0,
-   "itens": 390,
-   "via": "leitor público",
-   "mensagem": "Lida pelo caminho: leitor público. "
+   "status": "erro",
+   "mensagem": "ConnectionError: todos os caminhos falharam (acesso direto: ConnectTimeout; como navegador: Timeout; leitor público: HTTPError)",
+   "verificado_em": "2026-12-20T03:53:53-03:00"
   },
   {
    "id": "cte-notas-tecnicas",
@@ -202,12 +175,9 @@
    "orgao": "Portal CT-e",
    "url": "https://www.cte.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=Y0nErnoZpsg=",
    "tipo": "indice",
-   "status": "ok",
-   "verificado_em": "2026-12-20T02:38:34-03:00",
-   "novos": 0,
-   "itens": 158,
-   "via": "acesso direto",
-   "mensagem": ""
+   "status": "erro",
+   "mensagem": "ConnectionError: todos os caminhos falharam (acesso direto: ConnectTimeout; como navegador: Timeout; leitor público: HTTPError)",
+   "verificado_em": "2026-12-20T03:53:53-03:00"
   },
   {
    "id": "svrs-nfce",
@@ -216,7 +186,7 @@
    "url": "https://dfe-portal.svrs.rs.gov.br/Nfce/Documentos",
    "tipo": "indice",
    "status": "ok",
-   "verificado_em": "2026-12-20T02:38:34-03:00",
+   "verificado_em": "2026-12-20T03:53:53-03:00",
    "novos": 0,
    "itens": 36,
    "via": "acesso direto",
@@ -228,12 +198,9 @@
    "orgao": "NFS-e Nacional",
    "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica",
    "tipo": "indice",
-   "status": "ok",
-   "verificado_em": "2026-12-20T02:38:34-03:00",
-   "novos": 0,
-   "itens": 48,
-   "via": "como navegador",
-   "mensagem": "Lida pelo caminho: como navegador. "
+   "status": "erro",
+   "mensagem": "ConnectionError: todos os caminhos falharam (acesso direto: ConnectionError; como navegador: Timeout; leitor público: HTTPError)",
+   "verificado_em": "2026-12-20T03:53:53-03:00"
   },
   {
    "id": "nfse-rtc",
@@ -241,12 +208,9 @@
    "orgao": "NFS-e Nacional",
    "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc",
    "tipo": "indice",
-   "status": "ok",
-   "verificado_em": "2026-12-20T02:38:34-03:00",
-   "novos": 0,
-   "itens": 48,
-   "via": "como navegador",
-   "mensagem": "Lida pelo caminho: como navegador. "
+   "status": "erro",
+   "mensagem": "ConnectionError: todos os caminhos falharam (acesso direto: ConnectionError; como navegador: Timeout; leitor público: HTTPError)",
+   "verificado_em": "2026-12-20T03:53:53-03:00"
   },
   {
    "id": "simples-nacional",
@@ -254,12 +218,9 @@
    "orgao": "Simples Nacional",
    "url": "https://www8.receita.fazenda.gov.br/SimplesNacional/",
    "tipo": "noticias",
-   "status": "ok",
-   "verificado_em": "2026-12-20T02:38:34-03:00",
-   "novos": 0,
-   "itens": 27,
-   "via": "acesso direto",
-   "mensagem": ""
+   "status": "erro",
+   "mensagem": "ConnectionError: todos os caminhos falharam (acesso direto: ConnectTimeout; como navegador: Timeout; leitor público: HTTPError)",
+   "verificado_em": "2026-12-20T03:53:53-03:00"
   },
   {
    "id": "planalto-lc227",
